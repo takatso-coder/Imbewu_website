@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Imbewu</title>
+    
+<link rel="stylesheet" href="entrepreneur.css">
+</head>
+<body>
+    <aside class="sidebar" aria-label="Main Navigation">
+        <div class="logo-container">
+            <h2>Imbewu</h2>
+            <span>Entrepreneur Portal</span>
+        </div>
+        <nav class="sidebar-nav" aria-label="Dashboard Navigation">
+            <a href="#" class="nav-link active">
+                <i class="fas fa-chart-line" aria-hidden="true"></i> Dashboard
+            </a>
+            <a href="#" class="nav-link">
+                <i class="fas fa-building" aria-hidden="true"></i> Business Profile
+            </a>
+            <a href="#" class="nav-link">
+                <i class="fas fa-hand-holding-dollar" aria-hidden="true"></i> Funding
+            </a>
+            <a href="#" class="nav-link">
+                <i class="fas fa-crown" aria-hidden="true"></i> Subscription
+            </a>
+            <a href="#" class="nav-link">
+                <i class="fas fa-inbox" aria-hidden="true"></i> Inbox
+            </a>
+            <a href="#" class="nav-link">
+                <i class="fas fa-users" aria-hidden="true"></i> Community
+            </a>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="user-mini">
+                <img src="https://ui-avatars.com/api/?name=Ayanda+Maphosa&background=00C389&color=081C3A&size=40" alt="User Avatar">
+                <div>
+                    <strong>Ayanda Maphosa</strong>
+                    <small>Entrepreneur</small>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content" id="mainContent">
+        <header class="topbar" aria-label="User and Search Bar">
+            <div class="search-container" role="search">
+                <i class="fas fa-search" aria-hidden="true"></i>
+                <input type="text" placeholder="Search for businesses, investors..." aria-label="Search">
+                <i class="fas fa-magnifying-glass search-shortcut" aria-hidden="true"></i>
+            </div>
+            <div class="topbar-actions">
+                <button class="icon-btn" aria-label="Notifications" data-badge="3">
+                    <i class="fas fa-bell" aria-hidden="true"></i>
+                </button>
+                <button class="icon-btn" id="darkModeBtn" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon" aria-hidden="true"></i>
+                </button>
+                <button class="icon-btn" aria-label="Help">
+                    <i class="fas fa-circle-question" aria-hidden="true"></i>
+                </button>
+            </div>
+        </header>
+
+        <div class="welcome-section">
+            <div class="welcome-text">
+                <h1>Welcome Back, Ayanda 👋</h1>
+                <p>Manage your business profile, funding applications, investor relationships and growth opportunities.</p>
+            </div>
+            <div class="welcome-actions">
+                <button class="btn btn-primary"><i class="fas fa-plus" aria-hidden="true"></i> New Funding Application</button>
+                <button class="btn btn-outline"><i class="fas fa-file-import" aria-hidden="true"></i> Import Data</button>
+            </div>
+        </div>
+
+        <section class="kpi-grid" aria-label="Key Performance Indicators">
+            <div class="card kpi-card">
+                <div class="kpi-icon" style="background: rgba(0, 195, 137, 0.1); color: var(--secondary);">
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+                <div class="kpi-content">
+                    <span class="kpi-label">Business Health Score</span>
+                    <span class="kpi-value">87%</span>
+                    <span class="kpi-status positive">↑ Excellent</span>
+                </div>
+            </div>
+            <div class="card kpi-card">
+                <div class="kpi-icon" style="background: rgba(0, 217, 255, 0.1); color: var(--accent);">
+                    <i class="fas fa-rocket"></i>
+                </div>
+                <div class="kpi-content">
+                    <span class="kpi-label">Funding Readiness</span>
+                    <span class="kpi-value">82%</span>
+                    <span class="kpi-status positive">↑ Investor Ready</span>
+                </div>
+            </div>
+            <div class="card kpi-card">
+                <div class="kpi-icon" style="background: rgba(244, 197, 66, 0.1); color: var(--gold);">
+                    <i class="fas fa-shield-check"></i>
+                </div>
+                <div class="kpi-content">
+                    <span class="kpi-label">Verification Status</span>
+                    <span class="kpi-value">92%</span>
+                    <span class="kpi-status positive">✓ Verified</span>
+                </div>
+            </div>
+            <div class="card kpi-card">
+                <div class="kpi-icon" style="background: rgba(0, 195, 137, 0.08); color: var(--secondary);">
+                    <i class="fas fa-users"></i>
+                </div>
+                <div class="kpi-content">
+                    <span class="kpi-label">Investor Interest</span>
+                    <span class="kpi-value">16</span>
+                    <span class="kpi-status">Potential Investors</span>
+                </div>
+            </div>
+            <div class="card kpi-card">
+                <div class="kpi-icon" style="background: rgba(0, 217, 255, 0.08); color: var(--accent);">
+                    <i class="fas fa-file-invoice"></i>
+                </div>
+                <div class="kpi-content">
+                    <span class="kpi-label">Funding Requests</span>
+                    <span class="kpi-value">3</span>
+                    <span class="kpi-status">Active Applications</span>
+                </div>
+            </div>
+            <div class="card kpi-card">
+                <div class="kpi-icon" style="background: rgba(244, 197, 66, 0.08); color: var(--gold);">
+                    <i class="fas fa-user-check"></i>
+                </div>
+                <div class="kpi-content">
+                    <span class="kpi-label">Profile Completion</span>
+                    <span class="kpi-value">95%</span>
+                    <span class="kpi-status positive">✓ Complete</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="analytics-grid" aria-label="Analytics Charts">
+            <div class="card chart-card">
+                <div class="card-header">
+                    <h3>Revenue Overview</h3>
+                    <div class="chart-controls">
+                        <select class="chart-select">
+                            <option>Last 6 Months</option>
+                            <option>Last Year</option>
+                            <option>All Time</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="chart-container">
+                    <div class="chart-placeholder">
+                        <div class="chart-bars">
+                            <div class="chart-bar" style="height: 40%;"></div>
+                            <div class="chart-bar" style="height: 55%;"></div>
+                            <div class="chart-bar" style="height: 48%;"></div>
+                            <div class="chart-bar" style="height: 70%;"></div>
+                            <div class="chart-bar" style="height: 65%;"></div>
+                            <div class="chart-bar" style="height: 85%;"></div>
+                            <div class="chart-bar" style="height: 92%;"></div>
+                        </div>
+                        <div class="chart-labels">
+                            <span>Jan</span>
+                            <span>Feb</span>
+                            <span>Mar</span>
+                            <span>Apr</span>
+                            <span>May</span>
+                            <span>Jun</span>
+                            <span>Jul</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card chart-card">
+                <div class="card-header">
+                    <h3>Funding Analytics</h3>
+                    <span class="chart-total">R 870,000 <small>Total Raised</small></span>
+                </div>
+                <div class="chart-container">
+                    <div class="chart-placeholder">
+                        <div class="donut-wrapper">
+                            <div class="donut-container">
+                                <div class="donut-chart" style="background: conic-gradient(
+                                    var(--secondary) 0% 55%,
+                                    var(--accent) 55% 100%
+                                );"></div>
+                                <div class="donut-center">
+                                    <span class="donut-total">R 870k</span>
+                                    <small>Total</small>
+                                </div>
+                            </div>
+                            <div class="donut-legend">
+                                <span class="donut-legend-item">
+                                    <span class="legend-dot" style="background: var(--secondary);"></span>
+                                    Loans
+                                    <span class="legend-percent">55%</span>
+                                </span>
+                                <span class="donut-legend-item">
+                                    <span class="legend-dot" style="background: var(--accent);"></span>
+                                    Equity
+                                    <span class="legend-percent">45%</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card funding-table-section" aria-label="Funding Applications Table">
+            <div class="card-header">
+                <h3>Funding Applications</h3>
+                <div class="table-actions">
+                    <button class="btn btn-sm btn-outline"><i class="fas fa-file-export"></i> Export</button>
+                    <button class="btn btn-sm btn-primary"><i class="fas fa-plus"></i> New</button>
+                </div>
+            </div>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Application ID</th>
+                            <th>Funding Type</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                            <th>Date Submitted</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="font-mono">#IMB-2026-001</span></td>
+                            <td>Equity Investment</td>
+                            <td><strong>R 250,000</strong></td>
+                            <td><span class="badge badge-success">Matched</span></td>
+                            <td>08 Jul 2026</td>
+                            <td><a href="#" class="table-link">View</a></td>
+                        </tr>
+                        <tr>
+                            <td><span class="font-mono">#IMB-2026-002</span></td>
+                            <td>Business Loan</td>
+                            <td><strong>R 120,000</strong></td>
+                            <td><span class="badge badge-warning">Under Review</span></td>
+                            <td>05 Jul 2026</td>
+                            <td><a href="#" class="table-link">View</a></td>
+                        </tr>
+                        <tr>
+                            <td><span class="font-mono">#IMB-2026-003</span></td>
+                            <td>Equity Investment</td>
+                            <td><strong>R 500,000</strong></td>
+                            <td><span class="badge badge-info">Draft</span></td>
+                            <td>01 Jul 2026</td>
+                            <td><a href="#" class="table-link">Edit</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="card ai-advisor-section" aria-label="AI Business Advisor">
+            <div class="card-header">
+                <div class="ai-header">
+                    <i class="fas fa-robot" aria-hidden="true"></i>
+                    <h3>AI Business Advisor</h3>
+                    <span class="badge badge-premium">Premium</span>
+                </div>
+                <span class="ai-status">
+                    <span class="status-dot"></span> Active
+                </span>
+            </div>
+            <div class="advisor-content">
+                <div class="advisor-insight">
+                    <div class="insight-icon">
+                        <i class="fas fa-lightbulb" style="color: var(--gold);"></i>
+                    </div>
+                    <div>
+                        <h4>Funding Readiness Insights</h4>
+                        <p>Your business profile is highly attractive to investors. Consider uploading recent financial statements to increase your funding readiness score above 90%.</p>
+                        <div class="insight-metrics">
+                            <span><strong>Match Probability:</strong> 89%</span>
+                            <span><strong>Recommended Amount:</strong> R 350k - R 450k</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="advisor-actions">
+                    <button class="btn btn-primary"><i class="fas fa-file-pdf" aria-hidden="true"></i> Generate Full Report</button>
+                    <button class="btn btn-outline"><i class="fas fa-play" aria-hidden="true"></i> Run New Analysis</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="bottom-grid" aria-label="Activity and Notifications">
+            <div class="card activity-card">
+                <div class="card-header">
+                    <h3><i class="fas fa-clock-rotate-left" style="opacity:0.5; margin-right:0.5rem;"></i> Recent Activity</h3>
+                    <a href="#" class="card-link">View All →</a>
+                </div>
+                <ul class="activity-list" aria-label="Recent activity list">
+                    <li class="activity-item">
+                        <span class="activity-dot" style="background: var(--secondary);"></span>
+                        <div class="activity-content">
+                            <strong>Funding application submitted</strong>
+                            <span class="activity-time">2 hours ago</span>
+                        </div>
+                    </li>
+                    <li class="activity-item">
+                        <span class="activity-dot" style="background: var(--gold);"></span>
+                        <div class="activity-content">
+                            <strong>Business profile updated</strong>
+                            <span class="activity-time">Yesterday</span>
+                        </div>
+                    </li>
+                    <li class="activity-item">
+                        <span class="activity-dot" style="background: var(--accent);"></span>
+                        <div class="activity-content">
+                            <strong>New investor viewed your business</strong>
+                            <span class="activity-time">2 days ago</span>
+                        </div>
+                    </li>
+                    <li class="activity-item">
+                        <span class="activity-dot" style="background: var(--secondary);"></span>
+                        <div class="activity-content">
+                            <strong>Verification documents approved</strong>
+                            <span class="activity-time">3 days ago</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="card notifications-card">
+                <div class="card-header">
+                    <h3><i class="fas fa-bell" style="opacity:0.5; margin-right:0.5rem;"></i> Notifications</h3>
+                    <a href="#" class="card-link">Mark all read</a>
+                </div>
+                <ul class="notification-list" aria-label="Notifications list">
+                    <li class="notification-item unread">
+                        <div class="notification-icon" style="background: rgba(244, 197, 66, 0.15);">
+                            <i class="fas fa-handshake" style="color: var(--gold);"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p><strong>Investor expressed interest</strong> in your business</p>
+                            <span class="notification-time">15 min ago</span>
+                        </div>
+                    </li>
+                    <li class="notification-item unread">
+                        <div class="notification-icon" style="background: rgba(0, 195, 137, 0.15);">
+                            <i class="fas fa-arrow-up" style="color: var(--secondary);"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>Funding readiness score <strong>improved to 82%</strong></p>
+                            <span class="notification-time">1 hour ago</span>
+                        </div>
+                    </li>
+                    <li class="notification-item">
+                        <div class="notification-icon" style="background: rgba(0, 217, 255, 0.15);">
+                            <i class="fas fa-robot" style="color: var(--accent);"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>New <strong>AI recommendation</strong> available</p>
+                            <span class="notification-time">1 day ago</span>
+                        </div>
+                    </li>
+                    <li class="notification-item">
+                        <div class="notification-icon" style="background: rgba(0, 195, 137, 0.15);">
+                            <i class="fas fa-shield-check" style="color: var(--secondary);"></i>
+                        </div>
+                        <div class="notification-content">
+                            <p>Profile verification <strong>completed</strong></p>
+                            <span class="notification-time">2 days ago</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <footer class="dashboard-footer">
+            <p>© 2026 Imbewu Invest. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms and Conditions</a>
+                <a href="#">Support</a>
+            </div>
+        </footer>
+    </main>
+
+    <script src="entrepreneur.js"></script>
+</body>
+</html>

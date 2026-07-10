@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funding | Imbewu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="entrepreneur.css">
+
+</head>
+<body>
+    <aside class="sidebar" aria-label="Main Navigation">
+        <div class="logo-container">
+            <h2>Imbewu</h2>
+            <span>Entrepreneur Portal</span>
+        </div>
+        <nav class="sidebar-nav" aria-label="Dashboard Navigation">
+            <a href="dashboard.html" class="nav-link">
+                <i class="fas fa-chart-line" aria-hidden="true"></i> Dashboard
+            </a>
+            <a href="business-profile.html" class="nav-link">
+                <i class="fas fa-building" aria-hidden="true"></i> Business Profile
+            </a>
+            <a href="funding.html" class="nav-link active">
+                <i class="fas fa-hand-holding-dollar" aria-hidden="true"></i> Funding
+            </a>
+            <a href="subscription.html" class="nav-link">
+                <i class="fas fa-crown" aria-hidden="true"></i> Subscription
+            </a>
+            <a href="inbox.html" class="nav-link">
+                <i class="fas fa-inbox" aria-hidden="true"></i> Inbox
+            </a>
+            <a href="community.html" class="nav-link">
+                <i class="fas fa-users" aria-hidden="true"></i> Community
+            </a>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="user-mini">
+                <img src="https://ui-avatars.com/api/?name=Ayanda+Maphosa&background=00C389&color=081C3A&size=40" alt="User Avatar">
+                <div>
+                    <strong>Ayanda Maphosa</strong>
+                    <small>Entrepreneur</small>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content" id="mainContent">
+        <header class="topbar" aria-label="User and Search Bar">
+            <div class="search-container" role="search">
+                <i class="fas fa-search" aria-hidden="true"></i>
+                <input type="text" placeholder="Search for businesses, investors..." aria-label="Search">
+                <i class="fas fa-magnifying-glass search-shortcut" aria-hidden="true"></i>
+            </div>
+            <div class="topbar-actions">
+                <button class="icon-btn" aria-label="Notifications" data-badge="3">
+                    <i class="fas fa-bell" aria-hidden="true"></i>
+                </button>
+                <button class="icon-btn" id="darkModeBtn" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon" aria-hidden="true"></i>
+                </button>
+                <button class="icon-btn" aria-label="Help">
+                    <i class="fas fa-circle-question" aria-hidden="true"></i>
+                </button>
+            </div>
+        </header>
+
+        <div class="welcome-section">
+            <div class="welcome-text">
+                <h1>Funding & Verification</h1>
+                <p>Track your verification progress, monitor active funding applications, and manage your funding journey.</p>
+            </div>
+            <div class="welcome-actions">
+                <button class="btn btn-primary"><i class="fas fa-plus" aria-hidden="true"></i> New Application</button>
+                <button class="btn btn-outline"><i class="fas fa-sync" aria-hidden="true"></i> Refresh Status</button>
+            </div>
+        </div>
+
+        <section class="card verification-card">
+            <div class="card-header">
+                <h3><i class="fas fa-shield-alt" aria-hidden="true"></i> Verification Process</h3>
+                <span class="badge badge-success">92% Complete</span>
+            </div>
+            <div class="verification-progress">
+                <div class="verification-item completed">
+                    <span class="verification-icon"><i class="fas fa-check-circle"></i></span>
+                    <div class="verification-details">
+                        <strong>Business Registration</strong>
+                        <span class="verification-status">Verified</span>
+                    </div>
+                </div>
+                <div class="verification-item completed">
+                    <span class="verification-icon"><i class="fas fa-check-circle"></i></span>
+                    <div class="verification-details">
+                        <strong>Founder Identification</strong>
+                        <span class="verification-status">Verified</span>
+                    </div>
+                </div>
+                <div class="verification-item in-progress">
+                    <span class="verification-icon"><i class="fas fa-clock"></i></span>
+                    <div class="verification-details">
+                        <strong>Tax Clearance</strong>
+                        <span class="verification-status">In Progress</span>
+                    </div>
+                </div>
+                <div class="verification-item pending">
+                    <span class="verification-icon"><i class="fas fa-hourglass-half"></i></span>
+                    <div class="verification-details">
+                        <strong>Financial Statements</strong>
+                        <span class="verification-status">Pending</span>
+                    </div>
+                </div>
+                <div class="verification-item pending">
+                    <span class="verification-icon"><i class="fas fa-hourglass-half"></i></span>
+                    <div class="verification-details">
+                        <strong>Bank Statements</strong>
+                        <span class="verification-status">Pending</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="analytics-grid" aria-label="Funding Analytics">
+            <div class="card chart-card">
+                <div class="card-header">
+                    <h3>Funding Overview</h3>
+                    <span class="chart-total">R 870,000 <small>Total Raised</small></span>
+                </div>
+                <div class="chart-container">
+                    <div class="chart-placeholder">
+                        <div class="donut-wrapper">
+                            <div class="donut-container">
+                                <div class="donut-chart" data-loan="55" data-equity="45"></div>
+                                <div class="donut-center">
+                                    <span class="donut-total">R 870k</span>
+                                    <small>Total</small>
+                                </div>
+                            </div>
+                            <div class="donut-legend">
+                                <span class="donut-legend-item">
+                                    <span class="legend-dot legend-dot-loans"></span>
+                                    Loans
+                                    <span class="legend-percent">55%</span>
+                                </span>
+                                <span class="donut-legend-item">
+                                    <span class="legend-dot legend-dot-equity"></span>
+                                    Equity
+                                    <span class="legend-percent">45%</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card chart-card">
+                <div class="card-header">
+                    <h3>Funding Readiness</h3>
+                    <span class="chart-total">82% <small>Score</small></span>
+                </div>
+                <div class="chart-container">
+                    <div class="chart-placeholder" style="justify-content: center; align-items: center;">
+                        <div style="width: 100%; text-align: center;">
+                            <div style="height: 12px; background: var(--bg-tertiary); border-radius: 12px; overflow: hidden; margin: 0.5rem 0;">
+                                <div style="width: 82%; height: 100%; background: var(--secondary); border-radius: 12px;"></div>
+                            </div>
+                            <span style="font-size: 0.9rem; opacity: 0.7;">Your business is <strong>Investor Ready</strong></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card funding-table-section" aria-label="Funding Applications Table">
+            <div class="card-header">
+                <h3>Funding in Progress</h3>
+                <div class="table-actions">
+                    <button class="btn btn-sm btn-outline"><i class="fas fa-file-export"></i> Export</button>
+                    <button class="btn btn-sm btn-primary"><i class="fas fa-plus"></i> New</button>
+                </div>
+            </div>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Application ID</th>
+                            <th>Funding Type</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                            <th>Date Submitted</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="font-mono">#IMB-2026-001</span></td>
+                            <td>Equity Investment</td>
+                            <td><strong>R 250,000</strong></td>
+                            <td><span class="badge badge-success">Matched</span></td>
+                            <td>08 Jul 2026</td>
+                            <td><a href="#" class="table-link">View</a></td>
+                        </tr>
+                        <tr>
+                            <td><span class="font-mono">#IMB-2026-002</span></td>
+                            <td>Business Loan</td>
+                            <td><strong>R 120,000</strong></td>
+                            <td><span class="badge badge-warning">Under Review</span></td>
+                            <td>05 Jul 2026</td>
+                            <td><a href="#" class="table-link">View</a></td>
+                        </tr>
+                        <tr>
+                            <td><span class="font-mono">#IMB-2026-003</span></td>
+                            <td>Equity Investment</td>
+                            <td><strong>R 500,000</strong></td>
+                            <td><span class="badge badge-info">Draft</span></td>
+                            <td>01 Jul 2026</td>
+                            <td><a href="#" class="table-link">Edit</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <footer class="dashboard-footer">
+            <p>© 2026 Imbewu Invest. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms and Conditions</a>
+                <a href="#">Support</a>
+            </div>
+        </footer>
+    </main>
+
+    <script src="entrepreneur.js"></script>
+</body>
+</html>

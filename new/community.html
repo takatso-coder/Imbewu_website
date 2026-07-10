@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community | Imbewu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="entrepreneur.css">
+</head>
+<body>
+    <aside class="sidebar" aria-label="Main Navigation">
+        <div class="logo-container">
+            <h2>Imbewu</h2>
+            <span>Entrepreneur Portal</span>
+        </div>
+        <nav class="sidebar-nav" aria-label="Dashboard Navigation">
+            <a href="dashboard.html" class="nav-link">
+                <i class="fas fa-chart-line" aria-hidden="true"></i> Dashboard
+            </a>
+            <a href="business-profile.html" class="nav-link">
+                <i class="fas fa-building" aria-hidden="true"></i> Business Profile
+            </a>
+            <a href="funding.html" class="nav-link">
+                <i class="fas fa-hand-holding-dollar" aria-hidden="true"></i> Funding
+            </a>
+            <a href="subscription.html" class="nav-link">
+                <i class="fas fa-crown" aria-hidden="true"></i> Subscription
+            </a>
+            <a href="inbox.html" class="nav-link">
+                <i class="fas fa-inbox" aria-hidden="true"></i> Inbox
+            </a>
+            <a href="community.html" class="nav-link active">
+                <i class="fas fa-users" aria-hidden="true"></i> Community
+            </a>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="user-mini">
+                <img src="https://ui-avatars.com/api/?name=Ayanda+Maphosa&background=00C389&color=081C3A&size=40" alt="User Avatar">
+                <div>
+                    <strong>Ayanda Maphosa</strong>
+                    <small>Entrepreneur</small>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content" id="mainContent">
+        <header class="topbar" aria-label="User and Search Bar">
+            <div class="search-container" role="search">
+                <i class="fas fa-search" aria-hidden="true"></i>
+                <input type="text" placeholder="Search community posts, people..." aria-label="Search">
+                <i class="fas fa-magnifying-glass search-shortcut" aria-hidden="true"></i>
+            </div>
+            <div class="topbar-actions">
+                <button class="icon-btn" aria-label="Notifications" data-badge="3">
+                    <i class="fas fa-bell" aria-hidden="true"></i>
+                </button>
+                <button class="icon-btn" id="darkModeBtn" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon" aria-hidden="true"></i>
+                </button>
+                <button class="icon-btn" aria-label="Help">
+                    <i class="fas fa-circle-question" aria-hidden="true"></i>
+                </button>
+            </div>
+        </header>
+
+        <div class="welcome-section">
+            <div class="welcome-text">
+                <h1>Community</h1>
+                <p>Connect with fellow entrepreneurs, share milestones, and collaborate.</p>
+            </div>
+            <div class="welcome-actions">
+                <button class="btn btn-primary" id="newPostBtn"><i class="fas fa-plus"></i> New Post</button>
+            </div>
+        </div>
+
+        <div class="community-grid">
+            
+            <div class="feed-column">
+                
+                <div class="card new-post-card" id="newPostCard" style="display: none;">
+                    <div class="card-header">
+                        <h3>Create a Post</h3>
+                    </div>
+                    <div class="new-post-content">
+                        <textarea placeholder="Share your milestone, update, or question..."></textarea>
+                        <div class="new-post-actions">
+                            <button class="btn btn-primary" id="submitPostBtn"><i class="fas fa-paper-plane"></i> Post</button>
+                            <button class="btn btn-outline" id="cancelPostBtn">Cancel</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card post-card">
+                    <div class="post-header">
+                        <div class="post-author">
+                            <img src="https://ui-avatars.com/api/?name=Thabo+Moloi&background=00C389&color=fff&size=50" alt="Thabo Moloi">
+                            <div>
+                                <h4>Thabo Moloi</h4>
+                                <span class="post-meta">Entrepreneur • 2 hours ago</span>
+                            </div>
+                        </div>
+                        <button class="icon-btn connect-btn" title="Request to collaborate"><i class="fas fa-handshake"></i> Connect</button>
+                    </div>
+                    <div class="post-content">
+                        <p>🎉 Huge milestone! Secured R500,000 in funding from GrowthX Ventures. This will help us expand our operations and hire 10 new team members. Grateful for the support!</p>
+                        <div class="post-tag">Milestone: Funding Secured</div>
+                    </div>
+                    <div class="post-actions">
+                        <button class="action-btn"><i class="far fa-thumbs-up"></i> Like</button>
+                        <button class="action-btn"><i class="far fa-face-smile"></i> Celebrate</button>
+                        <button class="action-btn"><i class="far fa-heart"></i> Support</button>
+                        <button class="action-btn comment-toggle"><i class="far fa-comment"></i> Comment</button>
+                        <button class="action-btn"><i class="fas fa-share-alt"></i> Share</button>
+                    </div>
+                    <div class="post-reactions">
+                        <span><i class="fas fa-thumbs-up" style="color: #0A66C2;"></i> 12</span>
+                        <span><i class="fas fa-face-smile" style="color: #F4C542;"></i> 8</span>
+                        <span><i class="fas fa-heart" style="color: #E0245E;"></i> 5</span>
+                    </div>
+
+                    <div class="comment-section">
+                        <div class="comment">
+                            <img src="https://ui-avatars.com/api/?name=Lindiwe+Zulu&background=00D9FF&color=fff&size=40" alt="Lindiwe Zulu">
+                            <div class="comment-content">
+                                <strong>Lindiwe Zulu</strong>
+                                <p>Congratulations Thabo! That's amazing news. Would love to learn more about your journey.</p>
+                                <span class="comment-time">1 hour ago</span>
+                            </div>
+                        </div>
+                        <div class="comment">
+                            <img src="https://ui-avatars.com/api/?name=Sipho+Nkosi&background=F4C542&color=fff&size=40" alt="Sipho Nkosi">
+                            <div class="comment-content">
+                                <strong>Sipho Nkosi</strong>
+                                <p>Inspiring! Keep growing. We should collaborate on something.</p>
+                                <span class="comment-time">30 min ago</span>
+                            </div>
+                        </div>
+                        <div class="comment-input">
+                            <input type="text" placeholder="Write a comment...">
+                            <button class="btn btn-sm btn-primary">Post</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card post-card">
+                    <div class="post-header">
+                        <div class="post-author">
+                            <img src="https://ui-avatars.com/api/?name=Zanele+Mthembu&background=00C389&color=fff&size=50" alt="Zanele Mthembu">
+                            <div>
+                                <h4>Zanele Mthembu</h4>
+                                <span class="post-meta">Entrepreneur • 5 hours ago</span>
+                            </div>
+                        </div>
+                        <button class="icon-btn connect-btn" title="Request to collaborate"><i class="fas fa-handshake"></i> Connect</button>
+                    </div>
+                    <div class="post-content">
+                        <p>🏢 We opened our second branch in Cape Town! Our team has grown from 5 to 20 in just 6 months. Proud of what we're building. #Growth #Imbewu</p>
+                        <div class="post-tag">Milestone: New Branch</div>
+                    </div>
+                    <div class="post-actions">
+                        <button class="action-btn"><i class="far fa-thumbs-up"></i> Like</button>
+                        <button class="action-btn"><i class="far fa-face-smile"></i> Celebrate</button>
+                        <button class="action-btn"><i class="far fa-heart"></i> Support</button>
+                        <button class="action-btn comment-toggle"><i class="far fa-comment"></i> Comment</button>
+                        <button class="action-btn"><i class="fas fa-share-alt"></i> Share</button>
+                    </div>
+                    <div class="post-reactions">
+                        <span><i class="fas fa-thumbs-up" style="color: #0A66C2;"></i> 7</span>
+                        <span><i class="fas fa-face-smile" style="color: #F4C542;"></i> 10</span>
+                        <span><i class="fas fa-heart" style="color: #E0245E;"></i> 3</span>
+                    </div>
+                    <div class="comment-section">
+                        <div class="comment">
+                            <img src="https://ui-avatars.com/api/?name=Khumo+Mokoena&background=00D9FF&color=fff&size=40" alt="Khumo Mokoena">
+                            <div class="comment-content">
+                                <strong>Khumo Mokoena</strong>
+                                <p>Congratulations Zanele! What area in Cape Town?</p>
+                                <span class="comment-time">3 hours ago</span>
+                            </div>
+                        </div>
+                        <div class="comment-input">
+                            <input type="text" placeholder="Write a comment...">
+                            <button class="btn btn-sm btn-primary">Post</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="connect-column">
+                <div class="card connect-card">
+                    <div class="card-header">
+                        <h3>Entrepreneurs to Connect</h3>
+                    </div>
+                    <ul class="connect-list">
+                        <li class="connect-item">
+                            <img src="https://ui-avatars.com/api/?name=Lerato+Mbeki&background=00C389&color=fff&size=40" alt="Lerato Mbeki">
+                            <div>
+                                <strong>Lerato Mbeki</strong>
+                                <span>EcoTech Solutions</span>
+                            </div>
+                            <button class="btn btn-sm btn-primary"><i class="fas fa-plus"></i> Connect</button>
+                        </li>
+                        <li class="connect-item">
+                            <img src="https://ui-avatars.com/api/?name=Sabelo+Ndlovu&background=00D9FF&color=fff&size=40" alt="Sabelo Ndlovu">
+                            <div>
+                                <strong>Sabelo Ndlovu</strong>
+                                <span>AgriInnovate</span>
+                            </div>
+                            <button class="btn btn-sm btn-primary"><i class="fas fa-plus"></i> Connect</button>
+                        </li>
+                        <li class="connect-item">
+                            <img src="https://ui-avatars.com/api/?name=Nomsa+Ngwenya&background=F4C542&color=fff&size=40" alt="Nomsa Ngwenya">
+                            <div>
+                                <strong>Nomsa Ngwenya</strong>
+                                <span>HealthTech Africa</span>
+                            </div>
+                            <button class="btn btn-sm btn-primary"><i class="fas fa-plus"></i> Connect</button>
+                        </li>
+                        <li class="connect-item">
+                            <img src="https://ui-avatars.com/api/?name=Themba+Zulu&background=00C389&color=fff&size=40" alt="Themba Zulu">
+                            <div>
+                                <strong>Themba Zulu</strong>
+                                <span>FinTech Startup</span>
+                            </div>
+                            <button class="btn btn-sm btn-primary"><i class="fas fa-plus"></i> Connect</button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <footer class="dashboard-footer">
+            <p>© 2026 Imbewu Invest. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms and Conditions</a>
+                <a href="#">Support</a>
+            </div>
+        </footer>
+    </main>
+
+    <script src="entrepreneur.js"></script>
+</body>
+</html>
