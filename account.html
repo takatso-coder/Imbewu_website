@@ -1,0 +1,258 @@
+<!DOCTYPE html> 
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imbewu | Account</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+</head>
+    <body>
+
+        <header>
+        <h1>Imbewu</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="marketplace.html">Marketplace</a>
+            <a href="integration.html">Integration</a>
+            <a href="account.html">Account</a>
+            <a href="pages/admin-dashboard.html">Admin Dashboard</a>
+        </nav>
+        
+        </header>
+
+        <main>
+            
+
+            <section class="hero">
+
+            <h2>Join Imbewu</h2>
+
+            <p>
+                Create an account or sign in to connect with funding opportunities.
+            </p>
+
+        </section>
+
+
+         <section id="loginSection">
+
+         <h2>Login</h2>
+
+         <p>Welcome back! Sign in to access your Imbewu account.</p>
+
+         <form id="loginForm">
+
+         <label for="login-email">Email Address</label>
+         <input type="email"
+               id="login-email"
+               placeholder="Enter your email"
+               required>
+
+         <small id="loginEmailMessage"></small>
+
+         <label for="login-password">Password</label>
+
+         <div class="password-box">
+            <input type="password"
+                   id="login-password"
+                   placeholder="Enter your password"
+                   required>
+
+                   <a href="#" id="forgotPassword">Forgot Password?</a>
+
+            <button type="button" id="toggleLoginPassword">
+                  👁
+            </button>
+         </div>
+
+         <label class="remember">
+            <input type="checkbox">
+            Remember Me
+         </label>
+
+
+         <button type="submit" id="loginButton">
+            Login
+         </button>
+
+         <div id="loginMessage"></div>
+
+
+    </form>
+
+</section>
+
+            
+
+          <section>
+
+        <h2>Create an Account</h2>
+
+            <form id="registerForm">
+
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" placeholder="Enter your full name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="phone">Phone Number</label>
+
+                <input type="tel" id="phone" name="phone" placeholder="0821234567" pattern="0[6-8][0-9]{8}" maxlength="10" autocomplete="tel" required>
+
+                <label for="role">I want to join as</label>
+
+               <select id="role" required name="role" required>
+                       <option value=""
+                       >Select your role
+                     </option>
+                       <option value="entrepreneur">
+                        Entrepreneur
+                     </option>
+                       <option value="lender">
+                        Lender
+                     </option>
+                       <option value="investor">
+                        Shareholder Investor
+                     </option>
+                 </select>
+                  <div id="businessInfo" style="display: none;">
+
+                 <h3>Business Information</h3>
+
+                 <label >
+                    Business Name
+                 </label>
+
+                 <input type="text">
+
+                 <label>Industry</label>
+
+                 <select >
+
+                    <option value="">Select Industry</option>
+                    <option>Agriculture</option>
+                    <option>Technology</option>
+                    <option>Retail</option>
+                    <option>Salon & Beauty</option>
+                    <option>Manufacturing</option>
+                    <option>Township Business</option>
+                    <option>Construction</option>
+
+                 </select>
+
+                 <label for="years">
+                    Years in Business
+                 </label>
+
+                 <input
+                 type="number">
+                 
+                  </div>
+
+                
+
+                 <label>
+                    Password
+                 </label>
+
+                 <input type="password" id="password" placeholder="Create a password" required>
+                 <div class="password-check">
+
+                 <small id="strength"></small>
+
+                 <p id="length">❌ At least 8 characters</p>
+
+                 <p id="uppercase">❌ One uppercase letter</p>
+
+                 <p id="lowercase">❌ One lowercase letter</p>
+
+                 <p id="number">❌ One number</p>
+
+                 <p id="special">❌ One special character</p>
+
+                </div>
+
+                 <label for="confirm-password">Confirm Password</label>
+                 <input type="password" id="confirm-password" placeholder="Confirm your password" required>
+
+                 <button type="submit">Create Account</button>
+
+        </form>
+      </section>
+
+
+
+
+      <h2>Your information is Protected</h2>
+      <p>
+        Imbewu uses secure financial connections and responsible
+        data practices to protect users while enabling smarter
+        business funding decisions.
+      </p>
+      <ul>
+        <li>Secure Open Bnking connections</li>
+        <li>Encrypted data storage</li>
+        <li>AI-powered assessment</li>
+        <li>Verified identity checks</li>
+      </ul>
+      </section>
+
+
+      <section>
+        <h2>Ready to Get Started?</h2>
+        <p>
+            Create your account today and become part of a smarter funding ecosystem.
+        </p>
+
+        <a href="marketplace.html" class="btn">
+            Explore the Marketplace
+        </a>
+
+      </section>
+
+        </main>
+
+
+        <footer>
+            <p>&copy; 2026 Imbewu. All rights reserved.</p>
+        </footer>
+
+     <div id="forgotModal" class="modal">
+
+     <div class="modal-content">
+
+        <span id="closeModal">&times;</span>
+
+        <h2>Forgot Password?</h2>
+
+        <p>
+            Enter your email address and we'll send you a password reset link.
+        </p>
+
+        <input
+            type="email"
+            id="resetEmail"
+            placeholder="Enter your email">
+
+        <button id="resetButton">
+            Send Reset Link
+        </button>
+
+        <p id="resetMessage"></p>
+
+     </div>
+
+     </div>
+
+        <script src="js/scripts.js"></script>
+        
+
+    </body>
+
+</html>
+
+    

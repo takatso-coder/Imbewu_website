@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Imbewu | Funder Dashboard</title>
+
+    <link rel="stylesheet" href="../css/dashboard.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo">
+
+            <h2>Imbewu</h2>
+
+            <p>Funder Portal</p>
+
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <ul>
+
+                <li class="active">
+                    <a href="#overview">
+                        Dashboard
+                    </a>
+                </li>
+
+                <li>
+                    <a href="../marketplace.html">
+                        Marketplace
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        Portfolio
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#transactions">
+                        Transactions
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#analytics">
+                        Analytics
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#saved-businesses">
+                        Saved Businesses
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#messages">
+                        Messages
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#notifications">
+                        Notifications
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#settings">
+                        Settings
+                    </a>
+                </li>
+
+                <li>
+                    <a href="../pages/admin-dashboard.html">
+                        Admin Dashboard
+                    </a>
+                </li>
+
+                <li>
+                    <a href="../account.html">
+                        Logout
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </aside>
+
+
+
+
+    <main class="main-content">
+
+
+
+
+        <header class="topbar">
+
+            <button id="menuButton">
+                ☰
+            </button>
+
+            <h1 id="WelcomeMessage">
+                Welcome, Funder
+            </h1>
+
+            <div class="top-actions">
+
+                <input
+                    type="search"
+                    id="searchBusiness"
+                    placeholder="Search businesses...">
+
+                <button id="themeToggle">
+                    🌙
+                </button>
+
+                <button>
+                    🔔
+                </button>
+
+                <button>
+                    👤
+                </button>
+
+            </div>
+
+        </header>
+
+
+
+
+        <div class="dashboard-section active" id="overview">
+            <section class="hero">
+
+                <h2>
+                    Invest in South African Business Growth
+                </h2>
+
+                <p>
+                    Browse verified funding opportunities,
+                    manage your portfolio and connect with
+                    entrepreneurs looking for funding.
+                </p>
+
+            </section>
+
+            <section class="summary">
+
+            <div class="card">
+
+               <h3>
+                 Total Funding
+               </h3>
+
+              <h2 id="totalFunding">
+                   R0
+                 </h2>
+
+              <p>
+                 Funding committed
+             </p>
+
+         </div>
+
+
+            <div class="card">
+
+                <h3>
+                    Active Investments
+                </h3>
+
+                <h2 id="activeInvestments">
+                    0
+                </h2>
+
+                <p>
+                    Businesses funded
+                </p>
+
+            </div>
+
+
+
+            <div class="card">
+
+                <h3>
+                    Saved Businesses
+                </h3>
+
+                <h2 id="savedInvestment">
+                    0
+                </h2>
+
+                <p>
+                    Businesses bookmarked
+                </p>
+
+            </div>
+
+
+
+
+
+
+            <div class="card">
+
+                <h3>
+
+                    Pending Reviews
+
+                </h3>
+
+                <h2 id="pendingReviews">
+
+                    0
+
+                </h2>
+
+                <p>
+
+                    Awaiting your review
+
+                </p>
+
+            </div>
+
+            </section>
+
+            <section class="funding-mode">
+
+            <h2>
+
+                Funding Type
+
+            </h2>
+
+            <div class="mode-buttons">
+
+                <button class="active">
+
+                    Loan Funding
+
+                </button>
+
+                <button>
+
+                    Equity Investment
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+            <section class="opportunities">
+
+            <h2>Funding Opportunities</h2>
+
+            <p>
+                Businesses seeking funding will appear here once entrepreneurs
+                submit and administrators approve their applications.
+            </p>
+
+            <div class="empty-state">
+
+                <h3>No Funding Opportunities Yet</h3>
+
+                <p>
+                    There are currently no verified businesses looking for
+                    funding. Check back later or explore the marketplace.
+                </p>
+
+                <a href="../marketplace.html" class="btn">
+                    Browse Marketplace
+                </a>
+
+            </div>
+
+            </section>
+
+            <section class="portfolio">
+
+            <h2>My Portfolio</h2>
+
+            <div class="card">
+
+                <h3>Portfolio Summary</h3>
+
+                <p>No investments have been made yet.</p>
+
+                <ul>
+
+                    <li>Total Investment: <strong>R0</strong></li>
+
+                    <li>Businesses Funded: <strong>0</strong></li>
+
+                    <li>Expected Returns: <strong>R0</strong></li>
+
+                </ul>
+
+            </div>
+
+            </section>
+
+            <section class="activity">
+
+            <h2>Recent Activity</h2>
+
+            <div class="card">
+
+                <p>No recent activity available.</p>
+
+            </div>
+
+            </section>
+        </div>
+
+        <section class="notifications dashboard-section" id="notifications">
+
+            <h2>Notifications</h2>
+
+            <div class="card">
+
+                <p>You're all caught up.</p>
+
+                <p>No new notifications.</p>
+
+            </div>
+
+        </section>
+
+
+
+        <section class="messages dashboard-section" id="messages">
+
+            <h2>Messages</h2>
+
+            <div class="card">
+
+                <p>No conversations yet.</p>
+
+                <p>
+                    Messages from entrepreneurs will appear here once
+                    communication begins.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <section class="transactions dashboard-section" id="transactions">
+
+            <h2>Recent Transactions</h2>
+
+            <div class="card">
+
+                <p>No transactions recorded yet.</p>
+
+                <ul>
+                    <li>Pending commitment: <strong>R0</strong></li>
+                    <li>Completed payouts: <strong>R0</strong></li>
+                </ul>
+
+            </div>
+
+        </section>
+
+        <section class="analytics dashboard-section" id="analytics">
+
+            <h2>Analytics Overview</h2>
+
+            <div class="card">
+
+                <p>Your funding performance will appear here once you start investing.</p>
+
+                <ul>
+                    <li>Average return: <strong>0%</strong></li>
+                    <li>Portfolio health: <strong>Stable</strong></li>
+                </ul>
+
+            </div>
+
+        </section>
+
+        <section class="saved-businesses dashboard-section" id="saved-businesses">
+
+            <h2>Saved Businesses</h2>
+
+            <div class="card">
+
+                <p>You have not saved any businesses yet.</p>
+
+            </div>
+
+        </section>
+
+        <section class="settings dashboard-section" id="settings">
+
+            <h2>Account Settings</h2>
+
+            <div class="card">
+
+                <p>Update your profile information and funding preferences here.</p>
+
+                <a href="../account.html" class="btn">Edit Profile</a>
+
+            </div>
+
+        </section>
+
+        <section class="quick-actions dashboard-section" id="quick-actions">
+
+            <h2>Quick Actions</h2>
+
+            <div class="actions">
+
+                <a href="../marketplace.html" class="btn">
+                    Browse Marketplace
+                </a>
+
+                <a href="../account.html" class="btn">
+                    Update Profile
+                </a>
+
+                <button class="btn">
+                    Download Portfolio Report
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+
+<footer>
+
+    <p>&copy; 2026 Imbewu. All rights reserved.</p>
+
+    <p>Invest Today. Grow Tomorrow.</p>
+
+</footer>
+
+<script src="../js/scripts.js"></script>
+<script src="../data/mock-data.js"></script>
+<script src="../js/dashboard.js"></script>
+</body>
+</html>

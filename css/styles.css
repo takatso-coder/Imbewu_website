@@ -1,0 +1,237 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+
+}
+
+body{
+    background-color: #F8FAFC;
+    color: #1E293B;
+    line-height: 1.6;
+    padding-left: 250px;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+ul{
+    list-style: none;
+}
+
+img{
+    max-width: 100%;
+}
+
+header{
+    background: #081c3a;
+    color:#fff;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 25px;
+    padding: 25px 20px;
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 250px;
+    z-index: 1000;
+}
+header h1{
+    color: #00c389;
+}
+ 
+nav{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+nav a{
+    color:#fff;
+    font-weight: 500;
+    transition:.3s;
+    display: block;
+    padding: 10px 0;
+}
+
+nav a:hover{
+    color:#00D9FF;
+
+}
+
+.hero{
+    text-align: center;
+    padding: 100px 10%;
+}
+.hero h2{
+    font-size: 3rem;
+    color:#081C3A;
+}
+.hero p{
+    max-width: 700px;
+    margin:20px auto;
+}
+
+.btn{
+    display: inline-block;
+    background: #00C389;
+    color: #fff;
+    padding: 12px 28px;
+    border-radius:8px;
+    margin:10px;
+    transition:.3s;
+
+}
+
+.btn:hover{
+    background:#081C3A;
+
+}
+
+section{
+    padding:70px 10%;
+}
+
+section h2{
+    color:#081C3A;
+    margin-bottom: 20px;
+
+}
+
+.grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+
+}
+
+.card{
+    background: #fff;
+    padding:25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .08);
+    transition: 3s;
+
+}
+
+.card:hover{
+    transform: translateX(-5px);
+
+}
+
+.price{
+    font-size: 2rem;
+    color:#00C389;
+    margin:15px 0;
+
+}
+
+form{
+    max-width: 450px;
+    margin:auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+}
+
+input,
+select,
+textarea{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    outline:none;
+
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    border-color: #00D9FF;
+
+}
+
+button{
+    background:#00C389;
+    color:#fff;
+    padding: 12px;
+    border-radius: 6px;
+    cursor:pointer;
+
+}
+
+button:hover{
+    background:#081C3A;
+}
+
+table{
+    width:100%;
+    border-collapse: collapse;
+}
+
+th{
+    background:#081C3A;
+    color:#fff;
+}
+ 
+th,
+td{
+    padding:12px;
+    border:1px solid #add;
+    text-align: left;
+
+}
+
+
+footer{
+    background: #081C3A;
+    color: #fff;
+    text-align: center;
+    padding: 25px;
+    margin-top:50px;
+
+}
+
+
+@media(max-width:768px){
+    body{
+        padding-left: 0;
+    }
+
+    header{
+        position: static;
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        gap:15px;
+
+    }
+
+    nav{
+        flex-direction: column;
+        text-align: left;
+    }
+
+    .hero h2{
+        font-size:2rem;
+    }
+
+    .grid{
+        grid-template-columns: 1fr;
+    }
+
+}
+
+#businessInfo{
+    display:none;
+}
