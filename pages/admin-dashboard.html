@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imbewu | Admin Dashboard</title>
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body>
+    <div class="dashboard">
+        <aside class="sidebar" id="sidebar">
+            <div class="logo">
+                <h2>Imbewu</h2>
+                <p>Admin Portal</p>
+            </div>
+
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="active">
+                        <a href="#">Dashboard</a>
+                    </li>
+                    <li>
+                        <a href="#">Business Approvals</a>
+                    </li>
+                    <li>
+                        <a href="#">Funding Requests</a>
+                    </li>
+                    <li>
+                        <a href="#">Users</a>
+                    </li>
+                    <li>
+                        <a href="#">Reports</a>
+                    </li>
+                    <li>
+                        <a href="#">Notifications</a>
+                    </li>
+                    <li>
+                        <a href="#">Settings</a>
+                    </li>
+                    <li>
+                        <a href="../account.html">Logout</a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <button id="menuButton">☰</button>
+                <h1 id="welcomeMessage">Welcome, Admin</h1>
+
+                <div class="top-actions">
+                    <input type="search" id="searchBusiness" placeholder="Search platform...">
+                    <button id="themeToggle">🌙</button>
+                    <button>🔔</button>
+                    <button>👤</button>
+                </div>
+            </header>
+
+            <section class="hero">
+                <h2>Manage the Imbewu platform with confidence</h2>
+                <p>
+                    Review submitted businesses, oversee funding requests, monitor users,
+                    and keep the marketplace safe, credible, and growing.
+                </p>
+            </section>
+
+            <section class="summary">
+                <div class="card">
+                    <h3>Total Users</h3>
+                    <h2 id="totalUsers">0</h2>
+                    <p>Registered platform users</p>
+                </div>
+
+                <div class="card">
+                    <h3>Entrepreneurs</h3>
+                    <h2 id="entrepreneurs">0</h2>
+                    <p>Business owners on the platform</p>
+                </div>
+
+                <div class="card">
+                    <h3>Funders</h3>
+                    <h2 id="funders">0</h2>
+                    <p>Active investors and lenders</p>
+                </div>
+
+                <div class="card">
+                    <h3>Approved Businesses</h3>
+                    <h2 id="approvedBusinesses">0</h2>
+                    <p>Visible in the marketplace</p>
+                </div>
+
+                <div class="card">
+                    <h3>Pending Businesses</h3>
+                    <h2 id="pendingBusinesses">0</h2>
+                    <p>Awaiting admin review</p>
+                </div>
+
+                <div class="card">
+                    <h3>Total Funding Requests</h3>
+                    <h2 id="totalFundingRequests">0</h2>
+                    <p>Applications submitted for review</p>
+                </div>
+            </section>
+
+            <section class="panel-grid">
+                <div class="panel">
+                    <div class="panel-header">
+                        <h3>Pending Businesses</h3>
+                        <a href="#" class="btn">Review All</a>
+                    </div>
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>Business</th>
+                                <th>Owner</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Bright Harvest</td>
+                                <td>Nomsa M.</td>
+                                <td><span class="status-badge pending">Pending</span></td>
+                            </tr>
+                            <tr>
+                                <td>EcoTextiles</td>
+                                <td>Thabo K.</td>
+                                <td><span class="status-badge pending">Pending</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="panel">
+                    <div class="panel-header">
+                        <h3>Funding Requests</h3>
+                        <a href="#" class="btn">View All</a>
+                    </div>
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>Business</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Green Motors</td>
+                                <td>R250,000</td>
+                                <td><span class="status-badge approved">Approved</span></td>
+                            </tr>
+                            <tr>
+                                <td>Urban Foods</td>
+                                <td>R120,000</td>
+                                <td><span class="status-badge pending">Pending</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="panel-grid">
+                <div class="panel">
+                    <div class="panel-header">
+                        <h3>User Groups</h3>
+                    </div>
+                    <ul class="metrics-list">
+                        <li><span>Entrepreneurs</span><strong>24</strong></li>
+                        <li><span>Funders</span><strong>11</strong></li>
+                        <li><span>Shareholder Investors</span><strong>6</strong></li>
+                    </ul>
+                </div>
+
+                <div class="panel">
+                    <div class="panel-header">
+                        <h3>Notifications</h3>
+                    </div>
+                    <ul class="metrics-list">
+                        <li><span>5 new businesses awaiting approval</span></li>
+                        <li><span>2 users registered today</span></li>
+                        <li><span>1 funding request approved</span></li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="quick-actions">
+                <h2>Admin Actions</h2>
+                <div class="actions">
+                    <a href="#" class="btn">Approve Businesses</a>
+                    <a href="#" class="btn">Review Funding</a>
+                    <a href="#" class="btn">Export Report</a>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="../js/scripts.js"></script>
+    <script src="../js/dashboard.js"></script>
+</body>
+
+</html>

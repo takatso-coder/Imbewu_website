@@ -17,7 +17,8 @@
             <a href="index.html">Home</a>
             <a href="marketplace.html">Marketplace</a>
             <a href="integration.html">Integration</a>
-            <a href="account.html">Account</a>  
+            <a href="account.html">Account</a>
+            <a href="pages/admin-dashboard.html">Admin Dashboard</a>
         </nav>
         
         </header>
@@ -36,23 +37,53 @@
         </section>
 
 
-            
-            <section>
-                <h2>Login</h2>
+         <section id="loginSection">
 
-                <form id="loginForm">
+         <h2>Login</h2>
 
-                <label for="login-email">Email</label>
-                <input type="email" id="login-email" placeholder="Enter your email" required>
+         <p>Welcome back! Sign in to access your Imbewu account.</p>
 
-                <label for="login-password">Password</label>
-                <input type="password" id="login-password" placeholder="Enter your password" required>
+         <form id="loginForm">
 
-                <button type="submit">Login</button>
+         <label for="login-email">Email Address</label>
+         <input type="email"
+               id="login-email"
+               placeholder="Enter your email"
+               required>
 
-            </form>
+         <small id="loginEmailMessage"></small>
 
-            </section>
+         <label for="login-password">Password</label>
+
+         <div class="password-box">
+            <input type="password"
+                   id="login-password"
+                   placeholder="Enter your password"
+                   required>
+
+                   <a href="#" id="forgotPassword">Forgot Password?</a>
+
+            <button type="button" id="toggleLoginPassword">
+                  👁
+            </button>
+         </div>
+
+         <label class="remember">
+            <input type="checkbox">
+            Remember Me
+         </label>
+
+
+         <button type="submit" id="loginButton">
+            Login
+         </button>
+
+         <div id="loginMessage"></div>
+
+
+    </form>
+
+</section>
 
             
 
@@ -127,7 +158,23 @@
                  <label>
                     Password
                  </label>
+
                  <input type="password" id="password" placeholder="Create a password" required>
+                 <div class="password-check">
+
+                 <small id="strength"></small>
+
+                 <p id="length">❌ At least 8 characters</p>
+
+                 <p id="uppercase">❌ One uppercase letter</p>
+
+                 <p id="lowercase">❌ One lowercase letter</p>
+
+                 <p id="number">❌ One number</p>
+
+                 <p id="special">❌ One special character</p>
+
+                </div>
 
                  <label for="confirm-password">Confirm Password</label>
                  <input type="password" id="confirm-password" placeholder="Confirm your password" required>
@@ -174,7 +221,35 @@
             <p>&copy; 2026 Imbewu. All rights reserved.</p>
         </footer>
 
+     <div id="forgotModal" class="modal">
+
+     <div class="modal-content">
+
+        <span id="closeModal">&times;</span>
+
+        <h2>Forgot Password?</h2>
+
+        <p>
+            Enter your email address and we'll send you a password reset link.
+        </p>
+
+        <input
+            type="email"
+            id="resetEmail"
+            placeholder="Enter your email">
+
+        <button id="resetButton">
+            Send Reset Link
+        </button>
+
+        <p id="resetMessage"></p>
+
+     </div>
+
+     </div>
+
         <script src="js/scripts.js"></script>
+        
 
     </body>
 
