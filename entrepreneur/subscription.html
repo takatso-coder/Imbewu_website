@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscription | Imbewu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="entrepreneur.css">
+    <style>
+        .plans-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        .plan-card {
+            position: relative;
+            padding: 2rem 1.8rem;
+            text-align: center;
+            transition: all var(--transition);
+        }
+        @media (max-width: 768px) {
+            .plans-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .plan-card.popular {
+                transform: scale(1);
+            }
+            .plan-card.popular:hover {
+                transform: translateY(-6px);
+            }
+        }
+        .plan-select-btn {
+            width: 100%;
+            justify-content: center;
+        }
+        .plan-card.current-plan {
+            border: 2px solid var(--secondary);
+        }
+        .plan-card.popular {
+            border: 2px solid var(--secondary);
+            transform: scale(1.02);
+        }
+        .plan-card.popular:hover {
+            transform: scale(1.04);
+        }
+        .plan-card.premium {
+            background: linear-gradient(145deg, rgba(244, 197, 66, 0.05), rgba(0, 195, 137, 0.03));
+            border: 2px solid var(--gold);
+        }
+        .popular-badge,
+        .premium-badge {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            padding: 0.2rem 1.2rem;
+            border-radius: var(--radius-full);
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+        }
+        .popular-badge {
+            background: var(--secondary);
+            color: var(--primary);
+        }
+        .premium-badge {
+            background: var(--gold);
+            color: var(--primary);
+        }
+        .plan-card-header {
+            margin-top: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .plan-card-header h3 {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+        .plan-price-large {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--secondary);
+            display: block;
+        }
+        .plan-billing-small {
+            font-size: 0.85rem;
+            opacity: 0.5;
+        }
+        .plan-features-list {
+            list-style: none;
+            text-align: left;
+            margin: 1.5rem 0;
+            padding: 0;
+        }
+        .plan-features-list li {
+            padding: 0.4rem 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.9rem;
+        }
+        .plan-features-list li i {
+            flex-shrink: 0;
+            color: var(--secondary);
+        }
+        .current-plan-card {
+            margin-bottom: 2rem;
+            border-left: 5px solid var(--gold);
+        }
+        .plan-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .plan-status {
+            background: var(--secondary);
+            color: var(--primary);
+            padding: 0.2rem 1rem;
+            border-radius: var(--radius-full);
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+        .plan-info {
+            display: flex;
+            align-items: baseline;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 0.5rem;
+        }
+        .plan-info h2 {
+            font-size: 2rem;
+            font-weight: 700;
+        }
+        .plan-price {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--secondary);
+        }
+        .plan-billing {
+            font-size: 0.9rem;
+            opacity: 0.5;
+        }
+        .plan-features-summary p {
+            opacity: 0.7;
+            font-size: 0.95rem;
+            max-width: 600px;
+        }
+        .plan-actions {
+            display: flex;
+            gap: 12px;
+            margin-top: 1rem;
+            flex-wrap: wrap;
+        }
+        .billing-history {
+            margin-top: 1rem;
+        }
+        [data-theme="dark"] .plan-card.popular {
+            border-color: var(--secondary);
+        }
+        [data-theme="dark"] .plan-card.premium {
+            background: linear-gradient(145deg, rgba(244, 197, 66, 0.08), rgba(0, 195, 137, 0.05));
+        }
+    </style>
+</head>
+<body>
+    <aside class="sidebar" aria-label="Main Navigation">
+        <div class="logo-container">
+            <h2>Imbewu</h2>
+            <span>Entrepreneur Portal</span>
+        </div>
+        <nav class="sidebar-nav" aria-label="Dashboard Navigation">
+            <a href="dashboard.html" class="nav-link">
+                <i class="fas fa-chart-line" aria-hidden="true"></i> Dashboard
+            </a>
+            <a href="business-profile.html" class="nav-link">
+                <i class="fas fa-building" aria-hidden="true"></i> Business Profile
+            </a>
+            <a href="funding.html" class="nav-link">
+                <i class="fas fa-hand-holding-dollar" aria-hidden="true"></i> Funding
+            </a>
+            <a href="subscription.html" class="nav-link active">
+                <i class="fas fa-crown" aria-hidden="true"></i> Subscription
+            </a>
+            <a href="inbox.html" class="nav-link">
+                <i class="fas fa-inbox" aria-hidden="true"></i> Inbox
+            </a>
+            <a href="community.html" class="nav-link">
+                <i class="fas fa-users" aria-hidden="true"></i> Community
+            </a>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="user-mini">
+                <img src="https://ui-avatars.com/api/?name=Ayanda+Maphosa&background=00C389&color=081C3A&size=40" alt="User Avatar">
+                <div>
+                    <strong>Ayanda Maphosa</strong>
+                    <small>Entrepreneur</small>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content" id="mainContent">
+        <header class="topbar" aria-label="User and Search Bar">
+            <div class="search-container" role="search">
+                <i class="fas fa-search" aria-hidden="true"></i>
+                <input type="text" placeholder="Search..." aria-label="Search">
+                <i class="fas fa-magnifying-glass search-shortcut" aria-hidden="true"></i>
+            </div>
+            <div class="topbar-actions">
+                <button class="icon-btn" aria-label="Notifications" data-badge="3">
+                    <i class="fas fa-bell" aria-hidden="true"></i>
+                </button>
+                <button class="icon-btn" id="darkModeBtn" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon" aria-hidden="true"></i>
+                </button>
+                <button class="icon-btn" aria-label="Help">
+                    <i class="fas fa-circle-question" aria-hidden="true"></i>
+                </button>
+            </div>
+        </header>
+
+        <div class="welcome-section">
+            <div class="welcome-text">
+                <h1>Subscription Plans</h1>
+                <p>Choose the plan that best fits your business needs. Upgrade or downgrade anytime.</p>
+            </div>
+            <div class="welcome-actions">
+                <button class="btn btn-outline"><i class="fas fa-file-invoice"></i> Billing History</button>
+            </div>
+        </div>
+
+        
+        <div class="card current-plan-card">
+            <div class="card-header">
+                <div class="plan-header">
+                    <i class="fas fa-crown" style="color: var(--gold); font-size: 1.5rem;"></i>
+                    <h3>Your Current Plan</h3>
+                </div>
+                <span class="plan-status">Active</span>
+            </div>
+            <div class="plan-details">
+                <div class="plan-info">
+                    <h2>Seed</h2>
+                    <span class="plan-price">R150</span>
+                    <span class="plan-billing">/ month</span>
+                </div>
+                <div class="plan-features-summary">
+                    <p>Business profile, one active funding application, AI funding readiness assessment, investor matching and basic dashboard.</p>
+                </div>
+                <div class="plan-actions">
+                    <button class="btn btn-outline">Cancel Subscription</button>
+                    <button class="btn btn-primary">Change Plan</button>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="plans-grid">
+            <!-- Seed Plan -->
+            <div class="card plan-card current-plan" data-plan="seed">
+                <div class="plan-card-header">
+                    <h3>🌱 Seed</h3>
+                    <span class="plan-price-large">R150</span>
+                    <span class="plan-billing-small">/ month</span>
+                </div>
+                <ul class="plan-features-list">
+                    <li><i class="fas fa-check-circle" style="color: var(--secondary);"></i> Business profile</li>
+                    <li><i class="fas fa-check-circle" style="color: var(--secondary);"></i> One active funding application</li>
+                    <li><i class="fas fa-check-circle" style="color: var(--secondary);"></i> AI funding readiness assessment</li>
+                    <li><i class="fas fa-check-circle" style="color: var(--secondary);"></i> Investor matching</li>
+                    <li><i class="fas fa-check-circle" style="color: var(--secondary);"></i> Basic dashboard</li>
+                </ul>
+                <button class="btn btn-outline plan-select-btn" disabled>✓ Current Plan</button>
+            </div>
+
+            
+            <div class="card plan-card popular" data-plan="sprout">
+                <div class="popular-badge">⭐ Most Popular</div>
+                <div class="plan-card-header">
+                    <h3>🌿 Sprout</h3>
+                    <span class="plan-price-large">R499</span>
+                    <span class="plan-billing-small">/ month</span>
+                </div>
+                <ul class="plan-features-list">
+                    <li><i class="fas fa-check-circle" style="color: var(--secondary);"></i> Everything in Seed</li>
+                    <li><i class="fas fa-check-circle" style="color: var(--secondary);"></i> Unlimited funding applications</li>
+                    <li><i class="fas fa-check-circle" style="color: var(--secondary);"></i> Enhanced analytics</li>
+                    <li><i class="fas fa-check-circle" style="color: var(--secondary);"></i> Document storage</li>
+                    <li><i class="fas fa-check-circle" style="color: var(--secondary);"></i> Priority investor matching</li>
+                </ul>
+                <button class="btn btn-primary plan-select-btn">Select Plan</button>
+            </div>
+
+            
+            <div class="card plan-card premium" data-plan="harvest">
+                <div class="premium-badge">🌟 Premium</div>
+                <div class="plan-card-header">
+                    <h3>🌾 Harvest</h3>
+                    <span class="plan-price-large">R1 299</span>
+                    <span class="plan-billing-small">/ month</span>
+                </div>
+                <ul class="plan-features-list">
+                    <li><i class="fas fa-check-circle" style="color: var(--secondary);"></i> Everything in Sprout</li>
+                    <li><i class="fas fa-check-circle" style="color: var(--secondary);"></i> Premium investor visibility</li>
+                    <li><i class="fas fa-check-circle" style="color: var(--secondary);"></i> Financial reporting</li>
+                    <li><i class="fas fa-check-circle" style="color: var(--secondary);"></i> Business performance tracking</li>
+                    <li><i class="fas fa-check-circle" style="color: var(--secondary);"></i> Dedicated business support</li>
+                </ul>
+                <button class="btn btn-gold plan-select-btn">Select Plan</button>
+            </div>
+        </div>
+
+        
+        <div class="card billing-history">
+            <div class="card-header">
+                <h3>Billing History</h3>
+                <button class="btn btn-sm btn-outline"><i class="fas fa-download"></i> Download All</button>
+            </div>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Plan</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                            <th>Invoice</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>01 Jul 2026</td>
+                            <td>Seed</td>
+                            <td>R150</td>
+                            <td><span class="badge badge-success">Paid</span></td>
+                            <td><a href="#" class="table-link">Download</a></td>
+                        </tr>
+                        <tr>
+                            <td>01 Jun 2026</td>
+                            <td>Seed</td>
+                            <td>R150</td>
+                            <td><span class="badge badge-success">Paid</span></td>
+                            <td><a href="#" class="table-link">Download</a></td>
+                        </tr>
+                        <tr>
+                            <td>01 May 2026</td>
+                            <td>Seed</td>
+                            <td>R150</td>
+                            <td><span class="badge badge-success">Paid</span></td>
+                            <td><a href="#" class="table-link">Download</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <footer class="dashboard-footer">
+            <p>© 2026 Imbewu Invest. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms and Conditions</a>
+                <a href="#">Support</a>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

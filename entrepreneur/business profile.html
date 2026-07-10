@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Profile | Imbewu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="entrepreneur.css">
+</head>
+<body>
+    <aside class="sidebar" aria-label="Main Navigation">
+        <div class="logo-container">
+            <h2>Imbewu</h2>
+            <span>Entrepreneur Portal</span>
+        </div>
+        <nav class="sidebar-nav" aria-label="Dashboard Navigation">
+            <a href="dashboard.html" class="nav-link">
+                <i class="fas fa-chart-line" aria-hidden="true"></i> Dashboard
+            </a>
+            <a href="business-profile.html" class="nav-link active">
+                <i class="fas fa-building" aria-hidden="true"></i> Business Profile
+            </a>
+            <a href="funding.html" class="nav-link">
+                <i class="fas fa-hand-holding-dollar" aria-hidden="true"></i> Funding
+            </a>
+            <a href="subscription.html" class="nav-link">
+                <i class="fas fa-crown" aria-hidden="true"></i> Subscription
+            </a>
+            <a href="inbox.html" class="nav-link">
+                <i class="fas fa-inbox" aria-hidden="true"></i> Inbox
+            </a>
+            <a href="community.html" class="nav-link">
+                <i class="fas fa-users" aria-hidden="true"></i> Community
+            </a>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="user-mini">
+                <img src="https://ui-avatars.com/api/?name=Ayanda+Maphosa&background=00C389&color=081C3A&size=40" alt="User Avatar">
+                <div>
+                    <strong>Ayanda Maphosa</strong>
+                    <small>Entrepreneur</small>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content" id="mainContent">
+        <header class="topbar" aria-label="User and Search Bar">
+            <div class="search-container" role="search">
+                <i class="fas fa-search" aria-hidden="true"></i>
+                <input type="text" placeholder="Search..." aria-label="Search">
+                <i class="fas fa-magnifying-glass search-shortcut" aria-hidden="true"></i>
+            </div>
+            <div class="topbar-actions">
+                <button class="icon-btn" aria-label="Notifications" data-badge="3">
+                    <i class="fas fa-bell" aria-hidden="true"></i>
+                </button>
+                <button class="icon-btn" id="darkModeBtn" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon" aria-hidden="true"></i>
+                </button>
+                <button class="icon-btn" aria-label="Help">
+                    <i class="fas fa-circle-question" aria-hidden="true"></i>
+                </button>
+            </div>
+        </header>
+
+        <div class="welcome-section">
+            <div class="welcome-text">
+                <h1>Business Profile</h1>
+                <p>View and manage your business information, financials, and investor interest.</p>
+            </div>
+            <div class="welcome-actions">
+                <button class="btn btn-primary"><i class="fas fa-edit"></i> Edit Profile</button>
+                <button class="btn btn-outline"><i class="fas fa-file-pdf"></i> Download Summary</button>
+            </div>
+        </div>
+
+        <div class="profile-grid">
+            
+            <div class="profile-info-column">
+                <div class="card profile-card">
+                    <div class="business-logo">
+                        <img src="https://ui-avatars.com/api/?name=Urban+Harvest&background=00C389&color=fff&size=100" alt="Business Logo">
+                    </div>
+                    <div class="business-details">
+                        <h2>Urban Harvest</h2>
+                        <p class="business-tagline">Fresh produce delivered to your door</p>
+                        <ul class="business-info-list">
+                            <li><i class="fas fa-building"></i> <strong>Business Type:</strong> Private Company</li>
+                            <li><i class="fas fa-map-pin"></i> <strong>Address:</strong> 42 Market Street, Gqeberha, Eastern Cape, 6001</li>
+                            <li><i class="fas fa-industry"></i> <strong>Industry/Sector:</strong> AgriTech / Food Production</li>
+                            <li><i class="fas fa-calendar-alt"></i> <strong>Founded:</strong> 2022</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card revenue-card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-chart-simple"></i> Revenue Generated</h3>
+                    </div>
+                    <div class="revenue-stats">
+                        <div class="revenue-stat">
+                            <span class="stat-label">Monthly Revenue</span>
+                            <span class="stat-value">R 82,000</span>
+                        </div>
+                        <div class="revenue-stat">
+                            <span class="stat-label">Quarterly Revenue</span>
+                            <span class="stat-value">R 246,000</span>
+                        </div>
+                        <div class="revenue-stat">
+                            <span class="stat-label">Annual Revenue</span>
+                            <span class="stat-value">R 1.2M</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="profile-financial-column">
+                <!-- Loan Status -->
+                <div class="card loan-card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-hand-holding-dollar"></i> Existing Loan</h3>
+                        <span class="badge badge-success">Active</span>
+                    </div>
+                    <div class="loan-details">
+                        <div class="loan-item">
+                            <span class="label">Total Loan Amount</span>
+                            <span class="value">R 150,000</span>
+                        </div>
+                        <div class="loan-item">
+                            <span class="label">Amount Repaid</span>
+                            <span class="value">R 60,000</span>
+                        </div>
+                        <div class="loan-item">
+                            <span class="label">Amount Still Owe</span>
+                            <span class="value">R 90,000</span>
+                        </div>
+                        <div class="loan-item">
+                            <span class="label">Approximate Duration Left</span>
+                            <span class="value">8 months</span>
+                        </div>
+                        <div class="loan-progress">
+                            <div style="height: 8px; background: var(--bg-tertiary); border-radius: 8px; overflow: hidden;">
+                                <div style="width: 40%; height: 100%; background: var(--secondary); border-radius: 8px;"></div>
+                            </div>
+                            <span class="progress-label">40% repaid</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card investor-card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-users"></i> Investor Interest</h3>
+                        <span class="badge badge-warning">2 Interested</span>
+                    </div>
+                    <ul class="investor-list">
+                        <li class="investor-item">
+                            <div class="investor-avatar">
+                                <img src="https://ui-avatars.com/api/?name=Vunani+Capital&background=00C389&color=fff&size=40" alt="Vunani Capital">
+                            </div>
+                            <div class="investor-info">
+                                <strong>Vunani Capital</strong>
+                                <span>Offering R200,000 for 15% equity</span>
+                            </div>
+                            <button class="btn btn-sm btn-primary">View Offer</button>
+                        </li>
+                        <li class="investor-item">
+                            <div class="investor-avatar">
+                                <img src="https://ui-avatars.com/api/?name=Khosikhulu+Ventures&background=00D9FF&color=fff&size=40" alt="Khosikhulu Ventures">
+                            </div>
+                            <div class="investor-info">
+                                <strong>Khosikhulu Ventures</strong>
+                                <span>Considering R150,000 for 10% equity</span>
+                            </div>
+                            <button class="btn btn-sm btn-primary">View Offer</button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <footer class="dashboard-footer">
+            <p>© 2026 Imbewu Invest. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms and Conditions</a>
+                <a href="#">Support</a>
+            </div>
+        </footer>
+    </main>
+
+    <script src="entrepreneur.js"></script>
+</body>
+</html>
